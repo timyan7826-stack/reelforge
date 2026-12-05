@@ -80,6 +80,10 @@ output/<run_id>/
 └── final.mp4          # 成片
 ```
 
+### 示例产出
+
+一次完整的离线演示运行 —— 全部产物、manifest 与成本报告 —— 记录在 [docs/sample-run.md](docs/sample-run.md)。
+
 ## 配置
 
 一个 TOML 文件驱动一切，见 [`examples/config.example.toml`](examples/config.example.toml)。
@@ -136,11 +140,20 @@ OpenAI 兼容端点（DeepSeek、Moonshot、Ollama 的 OpenAI 桥接……）通
 
 ## 路线图
 
-- [ ] 字幕样式预设与逐词卡拉OK高亮
-- [ ] 片段间转场（交叉淡化、滑动）
-- [ ] `--batch` 子命令：主题文件 + 每主题预算
+**已完成**
+
+- [x] `batch` 子命令：主题文件批量生产
+- [x] 片段间场景转场（xfade / acrossfade）
+- [x] 字幕样式预设
+- [x] 可配置输出分辨率，含竖版 9:16（1080×1920）
+- [x] `picsum` 素材后端 —— 真实照片、无需 API key、按 seed 确定性选取
+
+**规划中**
+
+- [ ] 逐词卡拉OK字幕高亮
 - [ ] 本地优先的视频后端（ComfyUI / 本地模型）作为素材来源
 - [ ] 动态视频片段替代静态图（文生视频或素材包）
+- [ ] `batch` 运行时支持每主题预算上限与整批成本汇总
 
 ## 开发
 

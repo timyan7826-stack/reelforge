@@ -89,6 +89,11 @@ output/<run_id>/
 └── final.mp4          # the finished video
 ```
 
+### Sample output
+
+A complete offline demo run — every artifact, the manifest and the cost
+report — is documented in [docs/sample-run.md](docs/sample-run.md).
+
 ## Configuration
 
 One TOML file drives everything. See [`examples/config.example.toml`](examples/config.example.toml).
@@ -145,11 +150,20 @@ OpenAI-compatible endpoints (DeepSeek, Moonshot, Ollama's OpenAI bridge, ...) wo
 
 ## Roadmap
 
-- [ ] Subtitle styling presets & word-level karaoke
-- [ ] Scene transitions (crossfade, slide) between clips
-- [ ] `--batch` subcommand with a topics file + per-topic budget
+**Done**
+
+- [x] `batch` subcommand with a topics file
+- [x] Scene transitions (xfade / acrossfade) between clips
+- [x] Caption style presets
+- [x] Configurable output resolution, including vertical 9:16 (1080×1920)
+- [x] `picsum` assets backend — real photos, no API key, deterministic per seed
+
+**Planned**
+
+- [ ] Word-level karaoke caption highlighting
 - [ ] Local-first video backend (ComfyUI / local models) as an assets source
 - [ ] Video instead of still-image scenes (text-to-video or clip packs)
+- [ ] Per-topic budget caps and a batch-level cost roll-up for `batch` runs
 
 ## Development
 
