@@ -4,6 +4,23 @@ All notable changes to ReelForge are documented here.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.3.0] - 2026-12-18
+
+### Added
+
+- Agent Skill package in `skills/reelforge/`: a standard `SKILL.md`
+  (Agent Skills format) plus a one-command wrapper
+  (`scripts/make_video.py`) so Muse, Claude Code, Codex and other
+  skill-compatible agents can turn a topic into a finished MP4 locally —
+  offline and free by default, no API keys required.
+- `skills/reelforge/references/config-recipes.md`: copy-paste configs for
+  offline, picsum, real-LLM, real-TTS, local-assets and Pexels setups.
+
+### Fixed
+
+- `reelforge.__version__` now matches the package version (it still said
+  0.1.0 in the 0.2.0 release).
+
 ## [0.2.0] - 2026-12-05
 
 ### Added

@@ -94,6 +94,32 @@ output/<run_id>/
 A complete offline demo run — every artifact, the manifest and the cost
 report — is documented in [docs/sample-run.md](docs/sample-run.md).
 
+## Use it from your AI agent (Muse / Claude Code / Codex)
+
+ReelForge ships as an [Agent Skill](https://agentskills.io) in
+[`skills/reelforge/`](skills/reelforge/). Point your agent at this repo and
+ask it to install the skill, or drop the folder into your agent's skills
+directory yourself:
+
+```bash
+git clone https://github.com/timyan7826-stack/reelforge.git
+# Claude Code:  cp -r reelforge/skills/reelforge ~/.claude/skills/
+# Muse:         ask Muse to install the skill from this repo
+```
+
+Then just say what you want:
+
+> "Make me a vertical short video about why the sky is blue."
+> 「帮我做一条竖屏短视频，主题是为什么天空是蓝色的。」
+
+The skill runs the pipeline locally and offline by default — no API keys,
+$0 per video, same topic + seed reproduces the same MP4. Offline mode uses
+a template script, placeholder images and silent narration with burned-in
+captions; it proves the pipeline end to end rather than producing a
+polished AI video. Real script writing and voiceover are opt-in with your
+own OpenAI-compatible key — see
+[`skills/reelforge/references/config-recipes.md`](skills/reelforge/references/config-recipes.md).
+
 ## Configuration
 
 One TOML file drives everything. See [`examples/config.example.toml`](examples/config.example.toml).

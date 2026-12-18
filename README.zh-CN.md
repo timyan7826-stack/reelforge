@@ -84,6 +84,28 @@ output/<run_id>/
 
 一次完整的离线演示运行 —— 全部产物、manifest 与成本报告 —— 记录在 [docs/sample-run.md](docs/sample-run.md)。
 
+## 在你的 AI agent 里用（Muse / Claude Code / Codex）
+
+ReelForge 附带一个 [Agent Skill](https://agentskills.io) 技能包，放在
+[`skills/reelforge/`](skills/reelforge/)。让你的 agent 从这个仓库安装它，
+或者手动把文件夹放进 agent 的技能目录：
+
+```bash
+git clone https://github.com/timyan7826-stack/reelforge.git
+# Claude Code:  cp -r reelforge/skills/reelforge ~/.claude/skills/
+# Muse:         直接让 Muse 从这个仓库安装技能
+```
+
+然后用一句话下单：
+
+> 「帮我做一条竖屏短视频，主题是为什么天空是蓝色的。」
+
+技能默认在本地离线运行：不需要 API key、每条视频 0 成本、同主题同种子可复现
+同一条 MP4。离线模式是模板脚本 + 占位图 + 静音配音 + 烧录字幕，证明的是整条
+流水线能跑通，不是精修的 AI 视频。想要真脚本和真配音，用自己的 OpenAI 兼容
+key 即可，配置见
+[`skills/reelforge/references/config-recipes.md`](skills/reelforge/references/config-recipes.md)。
+
 ## 配置
 
 一个 TOML 文件驱动一切，见 [`examples/config.example.toml`](examples/config.example.toml)。

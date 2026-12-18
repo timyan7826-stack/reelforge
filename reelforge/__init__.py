@@ -4,5 +4,5 @@ Pipeline: topic -> script -> storyboard -> assets -> voiceover -> captions -> re
 Every stage is a swappable step; backends (LLM/TTS/assets) are pluggable.
 """
 
-__version__ = "0.1.0"
+__version__ = "0.3.0"
 __all__ = ["__version__"]
